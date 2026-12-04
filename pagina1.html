@@ -1,0 +1,185 @@
+<html>
+<head>
+	<title>mi pagina</title>
+<link rel="stylesheet" href="bootstrap-5.3.9-dist/css/bootstrap.min.css">
+
+<script src="bootstrap-5.3.9-dist/js/bootstrap.bundle.min.js"></script>
+<style>
+.tabla{
+    border-collapse: collapse;
+    border: 1px solid blue;
+}
+h1{
+color:red;
+text-align: center;
+}
+
+#cabecera nav ul{
+    list-style: none;
+    display: flex;
+    padding-left: 5px;
+}
+
+#cabecera nav ul li a{
+    color: blue;
+    text-decoration: none;
+    letter-spacing: 0.5px;
+    
+    
+}
+#cabecera{
+    background-color: #aa00aa;
+    padding: 30px 20px;
+   margin: 50px 10px 30px 0px;
+
+
+}
+#cabecera nav ul li a:hover{
+    opacity: 0.5;
+}
+</style>
+	
+</head>
+
+<body>
+	<header id="cabecera">
+		<nav>
+			<ul>
+				<li><a href="index.html">Inicio</a></li>
+				<li><a href="historia.html">Historia</a></li>
+				<li><a href="registro.html">Registro</a></li>
+			</ul>
+			
+		</nav>
+<nav class="navbar navbar-light bg-light">
+  <form class="form-inline">
+    <button class="btn btn-outline-success" type="button">Main button</button>
+    <button class="btn btn-sm btn-outline-secondary" type="button">Smaller button</button>
+  </form>
+</nav>
+	</header>
+<ul class="nav nav-tabs" id="miTab" role="tablist">
+
+        <li class="nav-item" role="presentation">
+            <button class="nav-link active"
+                    id="inicio-tab"
+                    data-bs-toggle="tab"
+                    data-bs-target="#inicio"
+                    type="button">
+                Inicio
+            </button>
+        </li>
+
+        <li class="nav-item" role="presentation">
+            <button class="nav-link"
+                    id="usuarios-tab"
+                    data-bs-toggle="tab"
+                    data-bs-target="#usuarios"
+                    type="button">
+                Usuarios
+            </button>
+        </li>
+
+        <li class="nav-item" role="presentation">
+            <button class="nav-link"
+                    id="contacto-tab"
+                    data-bs-toggle="tab"
+                    data-bs-target="#contacto"
+                    type="button">
+                Contacto
+            </button>
+        </li>
+
+    </ul>
+<div class="tab-content mt-3">
+
+    <div class="tab-pane fade show active" id="inicio">
+        <h1>Qué es HTML?</h1>
+        <p>Contenido de la pestaña Inicio.</p>
+    </div>
+
+    <div class="tab-pane fade" id="usuarios">
+        <h1>Usuarios</h1>
+        <p>Aquí irá la información de usuarios.</p>
+    </div>
+
+    <div class="tab-pane fade" id="contacto">
+        <h1>Contacto</h1>
+        <p>Aquí irá la información de contacto.</p>
+    </div>
+
+</div>
+
+	<main>
+		<h1 class="titulo">Qué es HTML?</h1>
+		<p>
+			Hypertext Markup Language (HTML)  o Lenguaje de marcado de hipertexto, se usa para generar documentos y se incluyen etiquetas o marcas. 
+		</p>
+		<p>
+			Es                               un estándar desarrollado <br/>
+ y regulado por la W3C, quien estandariza las tecnologías usadas en la Web.
+
+		</p>
+		<p>
+			El navegador es el encargado de interpretar las referencias y cargarlas componiendo la visualización final.
+		</p>
+
+		<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/HTML5_logo_and_wordmark.svg/250px-HTML5_logo_and_wordmark.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail">
+		<img src="assets/imagenes/HTML5_logo.webp" title="Logo HTML">
+
+<hr>
+
+
+		<h2>Pasos para crear una pagina web</h2>
+		<ol>
+			<li>Escribir el codigo html</li>
+			<li>Escribir el css</li>
+			<li>Escribir el codigo JavaScript</li>
+		</ol>
+		<h3>Caracterìsticas de HTML</h3>
+		<ul>
+			<li>Etiquetas de apertura y cierre</li>
+			<li>Contenido multimedia</li>
+		</ul>
+		<h4>Versiones de Html</h4>
+		<table id="tabla" class="tabla" border="1">
+			<thead>
+				<tr>
+					<th>Version</th>
+					<th>Año</th>
+					<th>Hito</th>
+
+				</tr>
+			</thead>
+			<tbody>
+				<tr>
+					<td>HTML 1.0</td>
+					<td>(1991–1993)</td>
+					<td>Primera propuesta con etiquetas básicas para texto, enlaces e imágenes.</td>
+				</tr>
+				<tr>
+					<td>HTML 2.0</td>
+					<td> (1995)</td>
+					<td>Primer estándar formal; incorporó formularios básicos.</td>
+				</tr>
+				<tr>
+					<td>HTML 3.2</td>
+					<td> (1997)</td>
+					<td>Añadió tablas, applets y opciones de estilo en línea.</td>
+				</tr>
+			</tbody>
+		</table>
+
+		<div id="recordatorio" class="tabla"
+			<h3>Recodatorio de presentacion de tarea</h3>
+			<p>Antes de enviar su tarea, recuerde validarlo con el validaor de html</p>
+			<a href="https://validator.w3.org/" target="_blank">Validador</a>
+		</div>
+	</main>
+	<br/>
+	<br/>
+	<footer>
+	<a href="https://www.unc.edu.pe" target="_blank">Visita la P&aacute;gina de la UNC Mañana</a>
+	</footer>
+</body>
+</html>
